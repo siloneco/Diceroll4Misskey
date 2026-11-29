@@ -13,7 +13,7 @@
   "dependencies": {
     "dotenv": "^18.0.10",
     "limiter": "^4.1.0",
-    "misskey-js": "2026.11.0"
+    "misskey-js": "2026.11.1"
   },
   "devDependencies": {
     "@types/jest": "30.0.0",
