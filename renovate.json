@@ -16,6 +16,12 @@
   },
   "packageRules": [
     {
+      "description": "pnpm counts 3 days from the end of the Node.js release date in UTC.",
+      "matchManagers": ["npm"],
+      "matchPackageNames": ["node"],
+      "minimumReleaseAge": "4 days"
+    },
+    {
       "matchUpdateTypes": ["minor", "patch"],
       "matchCurrentVersion": "!/^0/",
       "automerge": true
