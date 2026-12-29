@@ -20,7 +20,7 @@
     "@types/node": "26.6.12",
     "@typescript/native": "npm:typescript@7.1.2",
     "jest": "30.5.2",
-    "ts-jest": "29.4.15",
+    "ts-jest": "29.4.16",
     "ts-node": "10.9.2",
     "typescript": "npm:@typescript/typescript6@6.0.2"
   },
